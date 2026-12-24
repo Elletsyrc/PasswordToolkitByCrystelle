@@ -2,6 +2,16 @@
 
 A Python password strength checker, generator and encrypted manager, with two interfaces: a desktop window (GUI) and an animated, colorful Command Prompt (CMD) version.
 
+## Screenshots
+
+### GUI version
+
+![GUI strength checker](docs/gui.png)
+
+### CMD version
+
+![CMD main menu and live strength checker](docs/cmd.png)
+
 ## How the code works
 
 | File | What it does |
