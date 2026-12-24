@@ -62,9 +62,9 @@ Maximize the window first. Use **Up/Down** and **Enter** to choose, **Esc** to g
 - Copied passwords are cleared after about 30 seconds while the app stays open. Clipboard history may keep a copy.
 - There is no automatic lock. This is a learning project and has not been security audited.
 
-## Appreciation
+## Appreciation for myself
 
-To **Crystelle Villanueva**, the creator of this project: thank you for bringing the idea to life, pushing through the setup errors and asking for something more colorful. Be proud of what you built, and keep creating.
+To **Crystelle Villanueva**, the creator of this project.
 
 ## License
 
